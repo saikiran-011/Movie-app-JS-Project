@@ -42,7 +42,7 @@ body {
     width: 100%;
     height: 100%;
     object-fit: contain;
-    position: center center;
+    background-position: center center;
 }
 
 .movie-details {
@@ -51,7 +51,7 @@ body {
     padding: 8px;
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 8px;
 }
 
 .title {
@@ -65,4 +65,10 @@ body {
 .ratings{
     display: flex;
     justify-content: space-between;
+}
+
+.star-rating{
+    display: flex;
+    align-items: center;
+    gap: 4px;
 }
